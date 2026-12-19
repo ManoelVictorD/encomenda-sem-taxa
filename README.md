@@ -1,5 +1,7 @@
 # Encomenda Sem Taxa
 
+![Tela inicial em desktop, baseline visual versionada](tests/visual/resultado-desktop.png)
+
 **Essa taxa da encomenda retida é real ou é golpe?** Em dez/2026 a ESET alertou para o golpe da encomenda retida: mensagem ou anúncio leva a um site falso que imita os Correios, com contagem regressiva na tela e cobrança de taxa por Pix para beneficiário pessoa física. O Encomenda Sem Taxa é a verificação guiada dessa cobrança: você conta o que viu e recebe o veredito na etiqueta, sinal por sinal, sem pagar nada e sem clicar de novo no link.
 
 Site: https://manoelvictord.github.io/encomenda-sem-taxa/
