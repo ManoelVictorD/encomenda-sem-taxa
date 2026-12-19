@@ -1,0 +1,410 @@
+/* styles.css - identidade Encomenda Sem Taxa: etiqueta de postagem
+   colada em papelão kraft. Fundo kraft, tinta marrom de caneta,
+   laranja queimado de fita de aviso, verde de selo, código de barras
+   decorativo e campos como etiqueta de envio. Tokens versionados
+   (docs/DESIGN.md); nenhum hex mágico fora de :root. */
+
+/* Fonte embutida (Liberation Sans, licença SIL OFL): render igual em
+   qualquer máquina, sem a regressão visual comparar a fonte do
+   runner com a fonte local e reprovar por antialiasing. */
+@font-face {
+  font-family: "Liberation Sans";
+  src: url("./fonts/liberation-sans-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: block;
+}
+@font-face {
+  font-family: "Liberation Sans";
+  src: url("./fonts/liberation-sans-bold.woff2") format("woff2");
+  font-weight: 700 900;
+  font-display: block;
+}
+
+:root {
+  --papel: #f3e9d2;
+  --papel-cartao: #fffdf6;
+  --tinta: #4a2f1b;
+  --tinta-suave: #6b4a2f;
+  --laranja: #c2511f;
+  --laranja-escuro: #96400f;
+  --laranja-fundo: #fbe9dc;
+  --pare: #a61c12;
+  --pare-fundo: #fbe9e2;
+  --atencao: #7a4d00;
+  --atencao-fundo: #fdf0d0;
+  --confere: #2e6b34;
+  --confere-fundo: #e6f0e2;
+  --borda: #d8c39a;
+  --linha-form: #b98d5f;
+  --foco: #96400f;
+  --fonte-titulo: "Liberation Sans", Arial, sans-serif;
+  --fonte-corpo: "Liberation Sans", system-ui, Arial, sans-serif;
+  --esp-1: 0.5rem;
+  --esp-2: 1rem;
+  --esp-3: 1.5rem;
+  --esp-4: 2.5rem;
+  --raio: 3px;
+  --sombra: 0 2px 10px rgba(74, 47, 27, 0.18);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background:
+    repeating-linear-gradient(0deg, rgba(74, 47, 27, 0.025) 0 2px, transparent 2px 5px),
+    var(--papel);
+  color: var(--tinta);
+  font-family: var(--fonte-corpo);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+/* Cabeçalho como etiqueta de postagem: cartão creme sobre o kraft,
+   borda tracejada de picote, faixa de aviso e código de barras. */
+.cabecalho-etiqueta {
+  max-width: 920px;
+  margin: var(--esp-3) auto 0;
+  padding: 0 var(--esp-2);
+}
+.cabecalho-interno {
+  background: var(--papel-cartao);
+  border: 2px dashed var(--linha-form);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+  padding: var(--esp-3);
+}
+.cabecalho-linha {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--esp-2);
+  flex-wrap: wrap;
+  border-bottom: 2px solid var(--tinta);
+  padding-bottom: var(--esp-1);
+}
+.cabecalho-kicker {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--laranja-escuro);
+}
+.cabecalho-fragil {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.78rem;
+  font-weight: 900;
+  color: var(--pare);
+  border: 2px solid var(--pare);
+  padding: 0.1rem 0.5rem;
+  transform: rotate(-1.5deg);
+}
+.cabecalho-etiqueta h1 {
+  margin: 0.4rem 0 0.2rem;
+  font-family: var(--fonte-titulo);
+  font-size: clamp(2rem, 6vw, 3.1rem);
+  line-height: 1.05;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  color: var(--tinta);
+}
+.cabecalho-sub { margin: 0 0 var(--esp-2); max-width: 66ch; }
+.cabecalho-etiqueta nav { display: flex; gap: var(--esp-2); flex-wrap: wrap; }
+.cabecalho-etiqueta nav a {
+  color: var(--laranja-escuro);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.85rem;
+  padding: 0.6rem 0.2rem;
+}
+
+/* Código de barras decorativo: listras em gradiente + legenda.
+   Puramente visual (aria-hidden no HTML); não codifica dado nenhum. */
+.codigo-barras {
+  margin: var(--esp-2) 0;
+  padding-top: 34px;
+  background:
+    repeating-linear-gradient(90deg,
+      var(--tinta) 0 3px, transparent 3px 5px,
+      var(--tinta) 5px 6px, transparent 6px 10px,
+      var(--tinta) 10px 14px, transparent 14px 16px,
+      var(--tinta) 16px 17px, transparent 17px 21px)
+    top left / 260px 30px no-repeat;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: var(--tinta);
+  min-height: 52px;
+}
+
+main { max-width: 920px; margin: 0 auto; padding: var(--esp-3) var(--esp-2) var(--esp-4); }
+section { margin-bottom: var(--esp-4); }
+
+.titulo-secao {
+  font-family: var(--fonte-titulo);
+  font-size: 1.45rem;
+  color: var(--tinta);
+  border-bottom: 3px solid var(--laranja);
+  padding-bottom: var(--esp-1);
+  display: flex;
+  gap: var(--esp-2);
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+.campo-num {
+  background: var(--laranja-escuro);
+  color: #ffffff;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--raio);
+  white-space: nowrap;
+}
+
+form, .resultado, .estado-vazio, .estado-erro, .estado-carregando {
+  background: var(--papel-cartao);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+  padding: var(--esp-3);
+}
+
+.campo { margin-bottom: var(--esp-3); }
+.campo > label, legend {
+  display: block;
+  font-weight: 700;
+  color: var(--laranja-escuro);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.9rem;
+  margin-bottom: var(--esp-1);
+}
+.campo input[type="text"] {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.6rem 0.4rem;
+  font: inherit;
+  color: var(--tinta);
+  background: transparent;
+  border: none;
+  border-bottom: 2px dashed var(--linha-form);
+  border-radius: 0;
+}
+.campo input[type="text"]:focus { border-bottom: 2px solid var(--laranja-escuro); }
+.ajuda { color: var(--tinta-suave); font-size: 0.92rem; margin: var(--esp-1) 0 0; }
+
+fieldset.campo-opcoes {
+  border: 1px dashed var(--linha-form);
+  border-radius: var(--raio);
+  margin: 0 0 var(--esp-3);
+  padding: var(--esp-2);
+}
+.opcao {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  padding: 0.55rem 0.4rem;
+  min-height: 44px;
+  cursor: pointer;
+  border-radius: var(--raio);
+}
+.opcao:hover { background: var(--laranja-fundo); }
+.opcao input { width: 20px; height: 20px; margin-top: 0.15rem; accent-color: var(--laranja-escuro); flex: 0 0 auto; }
+
+button { font: inherit; cursor: pointer; }
+.botao-etiqueta {
+  background: var(--laranja-escuro);
+  color: #ffffff;
+  border: 2px dashed #ffffff;
+  outline: 2px solid var(--laranja-escuro);
+  border-radius: var(--raio);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.9rem 1.6rem;
+  min-height: 52px;
+  margin-right: var(--esp-2);
+}
+.botao-etiqueta:hover { background: var(--confere); outline-color: var(--confere); }
+.botao-etiqueta:active { transform: translateY(1px); }
+.botao-secundario {
+  background: var(--papel-cartao);
+  color: var(--laranja-escuro);
+  border: 2px solid var(--laranja-escuro);
+  border-radius: var(--raio);
+  font-weight: 700;
+  padding: 0.7rem 1.1rem;
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+}
+.botao-secundario:hover { background: var(--laranja-fundo); }
+.botao-secundario:active { transform: translateY(1px); }
+button:disabled { opacity: 0.55; cursor: not-allowed; }
+:focus-visible { outline: 3px solid var(--foco); outline-offset: 2px; }
+
+.erro { color: var(--pare); font-weight: 700; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.rotulo-arquivo { cursor: pointer; }
+
+/* A etiqueta do veredito, colada torta na caixa. */
+.resultado { margin-top: var(--esp-3); }
+.etiqueta-veredito {
+  border: 3px dashed currentColor;
+  border-radius: 4px;
+  padding: var(--esp-2) var(--esp-3);
+  transform: rotate(-0.5deg);
+  margin-bottom: var(--esp-3);
+}
+.etiqueta-pare { color: var(--pare); background: var(--pare-fundo); }
+.etiqueta-confira { color: var(--atencao); background: var(--atencao-fundo); }
+.etiqueta-confere { color: var(--confere); background: var(--confere-fundo); }
+.etiqueta-kicker {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.veredito-titulo {
+  margin: 0.2rem 0;
+  font-family: var(--fonte-titulo);
+  font-size: clamp(1.5rem, 4.5vw, 2.1rem);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  line-height: 1.15;
+}
+.veredito-detalhe { margin: 0; color: var(--tinta); }
+
+.subtitulo {
+  font-family: var(--fonte-titulo);
+  color: var(--laranja-escuro);
+  font-size: 1.15rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: var(--esp-3) 0 var(--esp-2);
+}
+
+.sinais { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--esp-2); }
+.sinal {
+  border: 1px solid var(--borda);
+  border-left: 6px solid var(--linha-form);
+  border-radius: var(--raio);
+  padding: var(--esp-2);
+  background: #ffffff;
+}
+.sinal-grave { border-left-color: var(--pare); }
+.sinal-atencao { border-left-color: var(--atencao); }
+.sinal-ok { border-left-color: var(--confere); }
+.sinal-cabeca { margin: 0 0 var(--esp-1); display: flex; gap: var(--esp-1); align-items: center; flex-wrap: wrap; }
+.sinal p { margin: 0 0 var(--esp-1); overflow-wrap: anywhere; }
+.selo {
+  font-size: 0.72rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border: 2px solid currentColor;
+  border-radius: 3px;
+  padding: 0.1rem 0.45rem;
+  transform: rotate(-2deg);
+  white-space: nowrap;
+}
+.selo-grave { color: var(--pare); }
+.selo-atencao { color: var(--atencao); }
+.selo-ok { color: var(--confere); }
+.fonte-regra { color: var(--tinta-suave); font-size: 0.85rem; }
+
+.ja-pagou {
+  border: 2px solid var(--pare);
+  border-radius: var(--raio);
+  padding: 0 var(--esp-2) var(--esp-2);
+  margin-top: var(--esp-3);
+  background: var(--pare-fundo);
+}
+.passos, .roteiro { margin: 0; padding-left: 1.4rem; display: grid; gap: var(--esp-2); }
+.passo p { margin: 0.2rem 0; }
+.alertas ul, .fontes { margin: 0; padding-left: 1.3rem; display: grid; gap: var(--esp-1); }
+
+.acoes-resultado, .acoes-salvos { display: flex; gap: var(--esp-2); flex-wrap: wrap; margin-top: var(--esp-3); }
+
+.salvos { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--esp-2); }
+.salvo {
+  display: flex;
+  gap: var(--esp-2);
+  align-items: center;
+  flex-wrap: wrap;
+  background: var(--papel-cartao);
+  border: 1px dashed var(--linha-form);
+  border-radius: var(--raio);
+  padding: var(--esp-2);
+}
+.salvo-texto { flex: 1 1 240px; overflow-wrap: anywhere; }
+
+.aviso-educativo {
+  border-left: 6px solid var(--laranja);
+  background: var(--laranja-fundo);
+  padding: var(--esp-2);
+  margin-top: var(--esp-3);
+}
+.rodape {
+  background: var(--tinta);
+  color: var(--papel);
+  padding: var(--esp-3) var(--esp-2);
+  text-align: center;
+}
+.rodape p { max-width: 920px; margin: 0 auto; }
+
+#toast {
+  position: fixed;
+  left: 50%;
+  bottom: 1.2rem;
+  transform: translate(-50%, 200%);
+  background: var(--tinta);
+  color: var(--papel);
+  font-weight: 700;
+  padding: 0.8rem 1.4rem;
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+  /* Vazio e fora da tela: invisível de verdade, sem vazar em captura
+     de página inteira. */
+  visibility: hidden;
+  transition: transform 0.25s ease, visibility 0.25s;
+  max-width: calc(100vw - 2rem);
+  text-align: center;
+}
+#toast.visivel { transform: translate(-50%, 0); visibility: visible; }
+
+.skeleton-etiqueta {
+  height: 110px;
+  border-radius: var(--raio);
+  background: linear-gradient(100deg, var(--laranja-fundo) 40%, #ffffff 50%, var(--laranja-fundo) 60%);
+  background-size: 200% 100%;
+  animation: pulso 1.4s infinite;
+  margin-bottom: var(--esp-2);
+}
+@keyframes pulso { from { background-position: 120% 0; } to { background-position: -80% 0; } }
+
+@media (max-width: 640px) {
+  .cabecalho-interno { padding: var(--esp-2); }
+  form, .resultado { padding: var(--esp-2); }
+  .botao-etiqueta { width: 100%; margin: 0 0 var(--esp-2); }
+  .acoes-resultado .botao-secundario, .acoes-salvos .botao-secundario { flex: 1 1 auto; justify-content: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-etiqueta { animation: none; }
+  #toast { transition: none; }
+  .etiqueta-veredito, .selo, .cabecalho-fragil { transform: none; }
+}
+
+@media print {
+  .cabecalho-etiqueta nav, #salvos, .acoes-resultado, .botao-etiqueta,
+  #botao-exemplo, #toast { display: none; }
+  body { background: #ffffff; }
+  form, .resultado { box-shadow: none; }
+  .etiqueta-veredito { transform: none; }
+}

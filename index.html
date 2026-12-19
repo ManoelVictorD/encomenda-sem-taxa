@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Encomenda Sem Taxa - essa taxa da encomenda retida é real ou é golpe?</title>
+<meta name="description" content="Confira os sinais da cobrança de taxa de encomenda: domínio correios.com.br, canal da mensagem, contagem regressiva, Pix para pessoa física, beneficiário e código de rastreio. Veredito sinal por sinal, roteiro oficial e o que fazer se já pagou. Grátis, offline, sem cadastro, tudo no seu aparelho.">
+<meta name="theme-color" content="#4a2f1b">
+<!--
+  CSP via meta (GitHub Pages não permite header). Sem a diretiva de
+  framing: ela só vale por header e o navegador emite mensagem no
+  console (baseline A39). A proteção contra framing é o frame-buster
+  em JS (frame-buster.js), registrado no THREAT-MODEL.
+-->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<script src="./frame-buster.js"></script>
+<link rel="stylesheet" href="./src/styles.css">
+<link rel="stylesheet" href="elevacao-a11y.css">
+<meta property="og:title" content="Encomenda Sem Taxa">
+<meta property="og:description" content="Verificação guiada e 100% local do golpe da encomenda retida: domínio, canal, contagem regressiva, cobrança por Pix, beneficiário e rastreio viram veredito sinal por sinal, com roteiro oficial e o que fazer se já pagou.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="cabecalho-etiqueta">
+  <div class="cabecalho-interno">
+    <div class="cabecalho-linha">
+      <p class="cabecalho-kicker">Etiqueta de conferência · encomenda retida</p>
+      <p class="cabecalho-fragil" aria-hidden="true">FRÁGIL: NÃO PAGUE NO IMPULSO</p>
+    </div>
+    <h1>Encomenda Sem Taxa</h1>
+    <p class="cabecalho-sub">Chegou mensagem dizendo que sua encomenda foi <strong>retida</strong> e pedindo <strong>taxa por Pix</strong> para liberar? Em dez/2026 a ESET alertou para esse golpe: site falso imitando os Correios, contagem regressiva e beneficiário pessoa física. Confira aqui, sinal por sinal, antes de pagar qualquer valor.</p>
+    <div class="codigo-barras codigo-barras-cabecalho" aria-hidden="true">ENCOMENDA SEM TAXA · CONFERIDO NO APARELHO</div>
+    <nav aria-label="Navegação principal">
+      <a href="#conferir">Conferir</a>
+      <a href="#salvos">Salvos</a>
+      <a href="#fontes">Fontes</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section id="conferir" aria-labelledby="titulo-conferir">
+    <h2 id="titulo-conferir" class="titulo-secao"><span class="campo-num">Etiqueta 01</span> O que a mensagem, o anúncio ou o site mostrou</h2>
+    <form id="form-conferencia" novalidate>
+      <div class="campo">
+        <label for="dominio">Endereço do site (domínio)</label>
+        <input id="dominio" name="dominio" type="text" inputmode="url" autocomplete="off" spellcheck="false" placeholder="ex.: correios.com.br">
+        <p class="ajuda">Cole ou digite o endereço que você viu. Ele é analisado só aqui, no seu aparelho: esta página nunca acessa o endereço conferido. Pode deixar em branco se não souber.</p>
+      </div>
+
+      <fieldset class="campo-opcoes">
+        <legend>Como essa cobrança chegou até você?</legend>
+        <label class="opcao"><input type="radio" name="canal" value="link-mensagem"> Link por SMS, WhatsApp ou e-mail</label>
+        <label class="opcao"><input type="radio" name="canal" value="anuncio"> Anúncio em rede social ou busca</label>
+        <label class="opcao"><input type="radio" name="canal" value="ligacao"> Ligação cobrando a taxa</label>
+        <label class="opcao"><input type="radio" name="canal" value="eu-entrei"> Eu mesmo entrei no site ou aplicativo oficial</label>
+        <label class="opcao"><input type="radio" name="canal" value="nao-sei"> Não sei / não lembro</label>
+      </fieldset>
+
+      <fieldset class="campo-opcoes">
+        <legend>Houve urgência ou pressão para pagar?</legend>
+        <label class="opcao"><input type="radio" name="urgencia" value="contagem"> Contagem regressiva ou prazo de minutos/horas</label>
+        <label class="opcao"><input type="radio" name="urgencia" value="ameaca-devolucao"> Ameaça de devolver ou descartar a encomenda</label>
+        <label class="opcao"><input type="radio" name="urgencia" value="sem-pressao"> Sem pressão nem prazo curto</label>
+        <label class="opcao"><input type="radio" name="urgencia" value="nao-sei"> Não sei / não reparei</label>
+      </fieldset>
+
+      <fieldset class="campo-opcoes">
+        <legend>Como a cobrança foi (ou seria) feita?</legend>
+        <label class="opcao"><input type="radio" name="cobranca" value="canal-oficial"> Dentro do site ou aplicativo oficial dos Correios</label>
+        <label class="opcao"><input type="radio" name="cobranca" value="pix-pessoa-fisica"> Pix para pessoa física</label>
+        <label class="opcao"><input type="radio" name="cobranca" value="pix-empresa"> Pix para empresa que não conheço</label>
+        <label class="opcao"><input type="radio" name="cobranca" value="boleto-cartao-site"> Boleto ou cartão no site do link</label>
+        <label class="opcao"><input type="radio" name="cobranca" value="ainda-nao"> Ainda não cobrou nada</label>
+      </fieldset>
+
+      <fieldset class="campo-opcoes">
+        <legend>Quem aparece como beneficiário do pagamento?</legend>
+        <label class="opcao"><input type="radio" name="beneficiario" value="oficial"> Correios ou órgão oficial identificado</label>
+        <label class="opcao"><input type="radio" name="beneficiario" value="outro"> Pessoa física ou empresa desconhecida</label>
+        <label class="opcao"><input type="radio" name="beneficiario" value="nao-conferi"> Não conferi o beneficiário</label>
+      </fieldset>
+
+      <fieldset class="campo-opcoes">
+        <legend>E o código de rastreio?</legend>
+        <label class="opcao"><input type="radio" name="rastreio" value="meu-codigo"> É o código de rastreio da minha compra</label>
+        <label class="opcao"><input type="radio" name="rastreio" value="codigo-desconhecido"> Código que eu não reconheço</label>
+        <label class="opcao"><input type="radio" name="rastreio" value="nao-comprei"> Não comprei nada / não espero encomenda</label>
+        <label class="opcao"><input type="radio" name="rastreio" value="nao-sei"> Não sei / não reparei</label>
+      </fieldset>
+
+      <div class="campo">
+        <label for="valor">Valor cobrado (R$, se já apareceu)</label>
+        <input id="valor" name="valor" type="text" inputmode="decimal" autocomplete="off" placeholder="ex.: 12,90">
+        <p class="ajuda">Não existe valor fixo de "taxa de liberação" por link. Pode deixar em branco se nenhum valor apareceu.</p>
+      </div>
+
+      <fieldset class="campo-opcoes">
+        <legend>Marque o que também aconteceu</legend>
+        <label class="opcao"><input type="checkbox" id="usa-marca" name="usaMarca"> O site usa logo e nome dos Correios</label>
+        <label class="opcao"><input type="checkbox" id="pede-dados" name="pedeDados"> Pede senha, CPF, cartão ou código de confirmação</label>
+        <label class="opcao"><input type="checkbox" id="promete-liberacao" name="prometeLiberacao"> Promete liberar na hora ou entregar hoje após pagar</label>
+        <label class="opcao"><input type="checkbox" id="dados-conversa" name="dadosConversa"> Pede dados ou documentos por conversa em aplicativo de mensagem</label>
+      </fieldset>
+
+      <fieldset class="campo-opcoes">
+        <legend>Você já pagou alguma coisa?</legend>
+        <label class="opcao"><input type="radio" name="jaPagou" value="nao"> Ainda não paguei</label>
+        <label class="opcao"><input type="radio" name="jaPagou" value="sim"> Já paguei</label>
+      </fieldset>
+
+      <p id="erro-form" class="erro" role="alert" hidden></p>
+      <button type="submit" class="botao-etiqueta">Conferir a etiqueta</button>
+      <button type="button" id="botao-exemplo" class="botao-secundario">Ver um exemplo de golpe</button>
+    </form>
+    <div id="resultado" aria-live="polite" aria-busy="true"><div class="estado-carregando" data-estado="carregando" role="status"><div class="skeleton skeleton-etiqueta" aria-hidden="true"></div><p>Carregando a etiqueta do veredito…</p></div></div>
+  </section>
+
+  <section id="salvos" aria-labelledby="titulo-salvos">
+    <h2 id="titulo-salvos" class="titulo-secao"><span class="campo-num">Etiqueta 02</span> Conferências salvas neste aparelho</h2>
+    <p class="ajuda">Salvas só aqui, no seu navegador. Nada é enviado para servidor nenhum.</p>
+    <div id="lista-salvos"></div>
+    <div class="acoes-salvos">
+      <button type="button" id="exportar" class="botao-secundario">Exportar salvos (.json)</button>
+      <label class="botao-secundario rotulo-arquivo" for="importar">Importar salvos</label>
+      <input type="file" id="importar" accept="application/json,.json" class="oculto">
+    </div>
+    <p id="erro-salvos" class="erro" role="alert" hidden></p>
+  </section>
+
+  <section id="fontes" aria-labelledby="titulo-fontes">
+    <h2 id="titulo-fontes" class="titulo-secao"><span class="campo-num">Etiqueta 03</span> De onde vem cada sinal</h2>
+    <ul class="fontes">
+      <li><strong>Golpe da encomenda retida:</strong> ESET, alerta de dez/2026: mensagem ou anúncio leva a site falso que imita os Correios, com contagem regressiva e taxa por Pix para beneficiário pessoa física (conferido em 19/12/2026).</li>
+      <li><strong>Canal oficial:</strong> Correios, alertas de fraude: rastreio e pagamento legítimo só nos canais oficiais, acessados digitando o endereço à mão, nunca pelo link recebido (conferido em 19/12/2026).</li>
+      <li><strong>Domínio oficial:</strong> o endereço oficial termina em correios.com.br; nome parecido fora desse domínio não é o canal oficial, mesmo com logo copiado (conferido em 19/12/2026).</li>
+      <li><strong>Tributo de importação:</strong> Correios / Minhas Importações: tributo de compra internacional, quando existe, aparece dentro do canal oficial após a consulta com o seu código; encomenda nacional não gera taxa de liberação por link (conferido em 19/12/2026).</li>
+      <li><strong>Dados pessoais:</strong> os Correios não pedem senha, CPF, cartão ou código de confirmação para liberar encomenda (conferido em 19/12/2026).</li>
+      <li><strong>Se já pagou Pix em golpe:</strong> Banco Central, Mecanismo Especial de Devolução (MED) pelo próprio banco, o quanto antes; e boletim de ocorrência na Polícia Civil (conferido em 19/12/2026).</li>
+    </ul>
+    <p class="aviso-educativo">Ferramenta educativa e gratuita, sem vínculo com os Correios. Ela não consulta rastreio de verdade, não coleta dados, nunca pede senha, CPF ou cartão e nunca acessa o endereço que você digitou. Antes de pagar qualquer valor, confirme no canal oficial digitando correios.com.br à mão. Regras conferidas em 19/12/2026.</p>
+  </section>
+</main>
+
+<footer class="rodape">
+  <p>Encomenda Sem Taxa: confira antes de pagar. Domínio correios.com.br digitado à mão, sem contagem regressiva, sem Pix para pessoa física. Tudo o que você digita fica no seu aparelho.</p>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="erro">O Encomenda Sem Taxa precisa de JavaScript para funcionar: toda a conferência é local, no seu aparelho.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
