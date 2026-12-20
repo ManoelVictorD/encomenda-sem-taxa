@@ -1,1 +1,89 @@
-{"background_color":"#f3e9d2","description":"Confira se a taxa da encomenda retida é real ou golpe: domínio correios.com.br, canal, contagem regressiva, Pix, beneficiário e rastreio. Tudo local, ferramenta educativa.","display":"standalone","icons":[{"purpose":"any","sizes":"192x192","src":"icons/icon-192.png","type":"image/png"},{"purpose":"any","sizes":"512x512","src":"icons/icon-512.png","type":"image/png"},{"purpose":"maskable","sizes":"512x512","src":"icons/maskable-512.png","type":"image/png"}],"lang":"pt-BR","name":"Encomenda Sem Taxa","orientation":"portrait","scope":"./","short_name":"Sem Taxa","start_url":"./","theme_color":"#4a2f1b"}
+{
+  "background_color": "#f3e9d2",
+  "description": "Confira se a taxa da encomenda retida é real ou golpe: domínio correios.com.br, canal, contagem regressiva, Pix, beneficiário e rastreio. Tudo local, ferramenta educativa.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icons/icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icons/icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icons/maskable-512.png",
+      "type": "image/png"
+    }
+  ],
+  "lang": "pt-BR",
+  "name": "Encomenda Sem Taxa",
+  "orientation": "portrait",
+  "scope": "./",
+  "short_name": "Sem Taxa",
+  "start_url": "./",
+  "theme_color": "#4a2f1b",
+  "shortcuts": [
+    {
+      "name": "Conferir a taxa",
+      "short_name": "Conferir",
+      "description": "Verificar se a cobrança da encomenda é golpe",
+      "url": "./#conferir",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Conferências salvas",
+      "short_name": "Salvos",
+      "description": "Ver conferências guardadas neste aparelho",
+      "url": "./#salvos",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Fontes oficiais",
+      "short_name": "Fontes",
+      "description": "Ver as fontes oficiais",
+      "url": "./#fontes",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/desktop.jpg",
+      "sizes": "1280x800",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Tela principal no computador"
+    },
+    {
+      "src": "screenshots/celular.jpg",
+      "sizes": "390x844",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Tela principal no celular"
+    }
+  ]
+}

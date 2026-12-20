@@ -72,7 +72,7 @@ describe('regressão: nascimento 19/12/2026', () => {
     const sw = ler('public/sw.js');
     expect(sw).not.toContain("endsWith(p.replace('./', ''))");
     expect(sw).toContain("rel === p.replace('./', '')");
-    expect(sw).toContain('encomenda-sem-taxa-v1');
+    expect(sw).toContain('encomenda-sem-taxa-v2');
     expect(sw).toContain('network-first');
   });
 
