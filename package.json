@@ -32,6 +32,7 @@
     "fuzz": "node scripts/fuzz.mjs",
     "gate-visual": "node scripts/gate-visual.mjs",
     "lint": "node scripts/lint-real.mjs",
+    "design-lint": "node scripts/design-lint.mjs",
     "perf-budget": "node scripts/performance-budget.mjs",
     "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
     "test": "vitest run",
