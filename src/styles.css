@@ -408,3 +408,40 @@ button:disabled { opacity: 0.55; cursor: not-allowed; }
   form, .resultado { box-shadow: none; }
   .etiqueta-veredito { transform: none; }
 }
+
+/* Cores forcadas (ESP-16): o veredito da etiqueta nao depende so da
+   cor do selo; pare, confira e confere se distinguem por borda,
+   peso e pelo texto do proprio veredito. */
+@media (forced-colors: active) {
+  body { background: Canvas; color: CanvasText; }
+  a { color: LinkText; }
+  .botao-etiqueta, .botao-secundario, .rotulo-arquivo {
+    background: ButtonFace; color: ButtonText;
+    border: 1px solid ButtonText; box-shadow: none; }
+  button:disabled { color: GrayText; border-color: GrayText; }
+  .campo input[type="text"] { background: Field; color: FieldText;
+    border: 1px solid ButtonText; }
+  .opcao { border: 1px solid CanvasText; }
+  .opcao:has(> input:checked), .opcao:has(input:checked) {
+    border: 2px solid Highlight; font-weight: bold; }
+  .opcao input { accent-color: Highlight; }
+  :focus-visible { outline: 3px solid Highlight; outline-offset: 2px; }
+  .skip-link { background: Canvas; color: LinkText;
+    border: 1px solid CanvasText; }
+  .resultado, .etiqueta-veredito, .salvo, .ja-pagou {
+    background: Canvas; color: CanvasText;
+    border: 1px solid CanvasText; box-shadow: none; }
+  .etiqueta-pare { border: 2px solid Highlight; font-weight: bold; }
+  .etiqueta-confira { border: 2px dashed CanvasText; }
+  .etiqueta-confere { border: 1px solid CanvasText; }
+  .selo { border: 1px solid CanvasText; }
+  .selo-grave { border: 2px solid Highlight; font-weight: bold; }
+  .selo-atencao { border: 2px dashed CanvasText; }
+  .sinal-grave { border: 2px solid Highlight; font-weight: bold; }
+  .sinal-atencao { border: 2px dashed CanvasText; }
+  .sinal-ok { border: 1px solid CanvasText; }
+  .erro { font-weight: bold; text-decoration: underline; }
+  #toast.visivel { background: Canvas; color: CanvasText;
+    border: 2px solid Highlight; }
+  ::selection { background: Highlight; color: HighlightText; }
+}
