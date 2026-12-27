@@ -31,3 +31,35 @@ Referência (arsenal/skill da disciplina + baseline) para decisão para evidênc
 | ESP-21 | Dados/ML/IA | N/A | Sem modelo/ML/IA própria: superfície inexistente; veredito determinístico auditável |
 
 Canário A49: plantado em 19/12/2026, presente em README.md e THREAT-MODEL.md, conferido por leitura de arquivo; URL nunca acessada.
+
+## Passada ESP-08 a ESP-14 de 2026-12-27 (baseline A183)
+
+Base conferida: 1931303. A conferência da cobrança de encomenda retida
+acontece inteira no aparelho de quem recebeu a mensagem, e é dessa
+arquitetura que saem os vereditos abaixo.
+
+- ESP-08 desktop: N/A. Não há aplicativo desktop nem Electron; a
+  entrega é uma PWA estática com service worker, e o molde em
+  docs/DESKTOP.md não cria superfície de binário entregue.
+- ESP-09 IoT: N/A. Nenhum firmware, sensor ou aparelho conectado faz
+  parte do produto; a entrada é o relato digitado pela pessoa.
+- ESP-10 limitação adaptativa no cliente: N/A nomeado. A página não
+  chama serviço externo nenhum, com ou sem cota: o domínio digitado
+  nunca é acessado e a decisão com os números está em docs/SLO.md.
+- ESP-11 WebSocket com origem estranha: N/A. Não existe WebSocket
+  autenticado nem servidor próprio; o transporte é arquivo estático
+  servido por HTTPS e cache local do service worker.
+- ESP-12 teste do código executável decidido antes da entrega
+  (SSDF PW.8): PASSA. Antes desta entrega foram escolhidos os tipos
+  que a revisão de texto não alcança: partição de equivalência do
+  classificador de domínio, suíte vitest com cobertura travada,
+  fuzz do validador de entrada, mutação com Stryker e varredura
+  estática do CI. Execução documentada nesta seção; achado triado:
+  nenhum defeito novo no classificador, e a fronteira do sufixo
+  parecido com o oficial ficou provada por teste.
+- ESP-13 governança em privacidade (LGPD, art. 50): PASSA, programa
+  registrado em PRIVACY.md a partir do fluxo real das conferências
+  salvas no navegador.
+- ESP-14 partição de equivalência (ISTQB 4.2.1): PASSA, teste novo
+  tests/particao-dominio-a183.test.js com 7 de 7 partições do
+  analisarDominio, incluindo entrada não textual e host malformado.
