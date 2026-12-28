@@ -63,3 +63,12 @@ arquitetura que saem os vereditos abaixo.
 - ESP-14 partição de equivalência (ISTQB 4.2.1): PASSA, teste novo
   tests/particao-dominio-a183.test.js com 7 de 7 partições do
   analisarDominio, incluindo entrada não textual e host malformado.
+
+## ESP-15 a ESP-21 (2026-12-28)
+
+Matriz conferida no código e aplicada nesta passada. ESP-15 N/A:
+veredito em texto e etiqueta de cor; ícones e capturas do manifesto não são imagem de conteúdo, sem srcset a declarar. ESP-16 PASSA: página única de conferência da taxa, título descritivo já no index.html, sem vista separada. ESP-17 PASSA:
+varredura sem captura vazia restante; o check-links passou a declarar o arquivo ilegível que pula e os blocos existentes já traziam motivo. ESP-18 PASSA: .env.example novo com APP_URL, CHROMIUM_EXECUTABLE e CI, e proteção de .env no .gitignore preservando o exemplo. ESP-19 PASSA: O job de dependency review do ci.yml roda só em pull request e bloqueia severidade alta, ação fixada por SHA completo. ESP-20 PASSA: No docs/SLO.md ficou o critério de chamado humano, que pede urgência, ação possível e impacto visível juntos. ESP-21 N/A:
+critério determinístico sobre a taxa cobrada, sem modelo treinado nem serviço de inferência.
+
+Fechamento por prática: imagem responsiva N/A; título da página PASSA; exceção tratada PASSA; ambiente documentado PASSA; dependência revisada no PR PASSA; alerta acionável PASSA; esquema de modelo N/A.

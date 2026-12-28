@@ -9,3 +9,8 @@ tests/visual/diff-*.png
 reports/
 .stryker-tmp/
 tests/visual/atual-*.png
+
+# Ambiente local nunca entra; o exemplo documentado entra.
+.env
+.env.*
+!.env.example

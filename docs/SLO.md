@@ -19,3 +19,14 @@ domínios de golpe, o cliente nasce com contagem de tentados e aceitos
 em janela de 60 segundos, K igual a 2 e recusa local sem rede, no
 padrão do Google SRE Book, e esta decisão é substituída na mesma
 passada.
+
+## Quando chamar uma pessoa (ESP-20, 2026-12-28)
+
+Chamar uma pessoa pede três coisas ao mesmo tempo: urgência, ação
+possível e impacto visível. Urgência é a conferência chamando de
+real uma taxa que é golpe, com a pessoa prestes a pagar; ação
+possível é corrigir o critério, republicar a página ou tirá-la do
+ar; impacto visível é o veredito invertido chegando a quem consulta
+ou a página indisponível. Oscilação breve de uptime sem veredito
+errado e falha de conferência interna ficam na issue da rotina, sem
+acordar ninguém.
