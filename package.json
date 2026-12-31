@@ -2,7 +2,7 @@
   "description": "Verificação guiada e 100% local do golpe da encomenda retida: domínio correios.com.br, canal da mensagem, contagem regressiva, cobrança por Pix, beneficiário e código de rastreio viram veredito sinal por sinal, roteiro oficial e o que fazer se já pagou. PWA offline, tudo local, ferramenta educativa.",
   "devDependencies": {
     "@stryker-mutator/core": "^10.1.1",
-    "@stryker-mutator/vitest-runner": "^10.1.1",
+    "@stryker-mutator/vitest-runner": "^10.2.0",
     "@vitest/coverage-v8": "^5.1.2",
     "axe-core": "^4.14.1",
     "jsdom": "^31.3.0",
