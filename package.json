@@ -19,7 +19,7 @@
   "license": "MIT",
   "name": "encomenda-sem-taxa",
   "overrides": {
-    "minimatch": "^11.0.8",
+    "minimatch": "^11.0.31",
     "qs": "^6.16.1"
   },
   "private": true,
